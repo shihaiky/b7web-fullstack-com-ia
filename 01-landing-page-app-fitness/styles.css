@@ -1,0 +1,644 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  list-style: none;
+  font-family: "Inter", sans-serif;
+}
+
+:root {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 120px;
+
+  --color-text-btn: #ffffff;
+  --color-text-logo: #ffffff;
+  --color-text-title: #111827;
+  --color-text-description: #4b5563;
+
+  --color-primary: #0f3e2e;
+  --color-secundary: #16a34a;
+}
+
+::selection {
+  background-color: var(--color-secundary);
+  color: #ffffff;
+}
+
+body {
+  padding: 28px 24px;
+  overflow-x: hidden;
+  background-color: #f8faf8;
+}
+
+.container {
+  width: 100%;
+  max-width: 1232px;
+  margin: 0px auto;
+}
+
+.main_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bg-shape-top-right {
+  position: absolute;
+  top: -120px;
+  right: -80px;
+
+  width: 780px;
+  height: 780px;
+  background: radial-gradient(
+    circle at 60% 40%,
+    rgba(200, 236, 212, 0.6) 0%,
+    rgba(228, 244, 233, 0.4) 45%,
+    rgba(255, 255, 255, 0) 70%
+  );
+  border-radius: 43% 57% 65% 35% / 48% 45% 55% 52%;
+  z-index: -2;
+  pointer-events: none;
+}
+
+.logo {
+  width: 4.4rem;
+  height: 4.4rem;
+  display: grid;
+  place-items: center;
+
+  padding: 6px 0px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  color: var(--color-text-logo);
+
+  font-family: "Plus Jakarta Sans";
+  font-size: 2.4rem;
+  font-weight: 800;
+}
+
+.menu {
+  display: none;
+}
+
+.menu ul {
+  display: flex;
+  gap: 40px;
+
+  margin-top: 6px;
+}
+
+.menu .item_selected {
+  color: var(--color-text-title);
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.menu .item_selected::after {
+  content: "";
+  display: block;
+
+  width: 37px;
+  height: 2.5px;
+  border-radius: 9999px;
+  background-color: var(--color-primary);
+  margin-top: 6px;
+}
+
+.menu li a {
+  text-decoration: none;
+
+  color: var(--color-text-description);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.mark {
+  color: var(--color-secundary);
+  font-family: "Plus Jakarta Sans";
+}
+
+.btn_primary {
+  display: flex;
+  align-items: center;
+
+  border: none;
+  border-radius: 9999px;
+  background: var(--color-primary);
+  padding: 10px 24px;
+
+  color: var(--color-text-btn);
+  cursor: pointer;
+
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--color-text-btn);
+}
+
+.feature_section {
+  margin-top: 12.8rem;
+}
+
+.section_title {
+  text-align: center;
+  display: grid;
+  gap: 8px;
+}
+
+.section_title::before {
+  content: "";
+  display: block;
+
+  width: 40px;
+  height: 4px;
+  border-radius: 9999px;
+  background-color: var(--color-secundary);
+  margin: 0px auto;
+}
+
+.hero_headline {
+  width: fit-content;
+  margin-top: 56px;
+
+  display: grid;
+  gap: 20px;
+}
+
+.title {
+  color: var(--color-text-title);
+  font-family: "Plus Jakarta Sans";
+
+  font-size: 3.6rem;
+  font-weight: 800;
+  line-height: 4.8rem;
+}
+
+.description {
+  color: var(--color-text-description);
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 2.6rem;
+}
+
+.feature_list {
+  display: flex;
+  gap: 2.4rem;
+
+  margin: 52px 0px 40px;
+}
+
+.feature_item {
+  color: #374151;
+  font-size: 1.2rem;
+  font-weight: 600;
+
+  display: grid;
+  place-items: center;
+  gap: 8px;
+}
+
+.feature_item .feature_icon {
+  border-radius: 50%;
+}
+
+.feature_icon {
+  display: flex;
+
+  background-color: #e5f5ec;
+  border: 1px solid #cdeed9;
+  padding: 16px;
+}
+
+.feature_list + .btn_primary {
+  font-size: 1.6rem;
+  height: 52px;
+  gap: 8px;
+
+  margin-bottom: 50px;
+}
+
+.feature_list + .btn_primary img {
+  margin-top: 1px;
+}
+
+.smartphone_svg {
+  width: 30rem;
+  display: block;
+  margin: 0px auto;
+}
+
+.health_list {
+  display: grid;
+  gap: 40px;
+
+  margin-top: 48px;
+  padding-left: 58px;
+
+  position: relative;
+}
+
+.health_list::before {
+  content: "";
+  display: "block";
+  width: 2px;
+  height: 205px;
+  background-color: #6ee7b7;
+
+  position: absolute;
+  left: 22px;
+}
+
+.health_title {
+  color: var(--color-text-title);
+  font-family: "Plus Jakarta Sans";
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.health_desc {
+  color: var(--color-text-description);
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 2rem;
+}
+
+.health_icon {
+  width: 45px;
+  height: 45px;
+
+  padding: 10px;
+  border-radius: 50%;
+  background-color: #eaf7ee;
+  border: 3px solid #ffffff;
+  box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
+
+  position: absolute;
+  left: 0px;
+}
+
+.card_wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+
+  margin-top: 56px;
+}
+
+.feature_card {
+  width: 100%;
+  max-width: 34.2rem;
+
+  border-radius: 24px;
+  padding: 24px 24px;
+  border: 1px solid rgba(229, 231, 235, 0.8);
+  background-color: var(--color-text-btn);
+  box-shadow: 0px 5px 20px 0px rgba(0, 0, 0, 0.04);
+}
+
+.feature_card .feature_card_screen {
+  width: 100%;
+}
+
+.feature_card_title {
+  display: flex;
+  gap: 8px;
+
+  color: var(--color-text-title);
+  font-family: "Plus Jakarta Sans";
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 2.4rem;
+
+  margin: 24px 0px 8px;
+}
+
+.feature_card_desc {
+  color: var(--color-text-description);
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 2.2rem;
+}
+
+.info_card {
+  max-width: 30rem;
+
+  padding: 32px 32px;
+  border-radius: 24px;
+  background-color: #ffffff;
+  border: 1px solid rgba(229, 231, 235, 0.8);
+  box-shadow: 0px 5px 20px 0px rgba(0, 0, 0, 0.04);
+}
+
+.info_card_icon {
+  width: 4.8rem;
+  height: 4.8rem;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 16px;
+  background-color: #e5f5ec;
+  border: 1px solid #afecc5;
+}
+
+.info_card_content {
+  margin-top: 24px;
+  display: grid;
+  gap: 12px;
+}
+
+.info_card_content strong {
+  color: var(--color-text-title);
+  font-family: "Plus Jakarta Sans";
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.info_card_content span {
+  display: block;
+  color: #047857;
+  font-family: "Inter";
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.info_card_title {
+  color: var(--color-text-title);
+  font-family: "Plus Jakarta Sans";
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.info_card_desc {
+  color: var(--color-text-description);
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 2.2rem;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  border-radius: 16px;
+  background-color: var(--color-text-btn);
+  padding: 23px;
+  border: 1px solid rgba(229, 231, 235, 0.8);
+}
+
+.details_summary {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 72px;
+
+  color: var(--color-text-title);
+  font-family: "Plus Jakarta Sans";
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 2.4rem;
+
+  cursor: pointer;
+}
+
+.details_icon {
+  width: 3.2rem;
+  height: 3.2rem;
+
+  padding: 8px;
+  border-radius: 50%;
+  background-color: #e5f5ec;
+}
+
+.details_desc {
+  color: var(--color-text-description);
+  margin-top: 1rem;
+  font-size: 1.4rem;
+  line-height: 2rem;
+}
+
+.details_wrapper {
+  max-width: 84.8rem;
+  margin: 56px auto 0px;
+
+  display: grid;
+  gap: 16px;
+}
+
+.footer {
+  color: #6b7280;
+  font-size: 1.2rem;
+  font-weight: 500;
+  text-align: center;
+
+  border-top: 1px solid #e5e7eb;
+  padding-top: 24px;
+  margin-top: 80px;
+}
+
+.section_banner {
+  border: 1px solid #bde5cc;
+  border-radius: 36px;
+  background: linear-gradient(90deg, #e3f4ea 0%, #d5efe0 50%, #c0e8ce 100%);
+  box-shadow: 0px 10px 30px -5px rgba(0, 0, 0, 0.04);
+
+  margin-top: 48px;
+  overflow: hidden;
+}
+
+.section_banner_wrapper {
+  padding: 55px 32px;
+}
+
+.section_banner_title {
+  color: var(--color-text-title);
+  font-family: "Plus Jakarta Sans";
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 3.4rem;
+  letter-spacing: -0.75px;
+}
+
+.section_banner_btn {
+  margin-top: 32px;
+
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.section_banner_btn span {
+  color: var(--color-text-title);
+  font-family: "Inter";
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.section_banner_img {
+  width: 100%;
+  height: 28.8rem;
+
+  background: url("./assets/mulher_correndo_sorridente_ao_ar_livre.jpg") no-repeat center / cover;
+}
+
+@media (width >= 768px) {
+  .menu {
+    display: block;
+  }
+
+  .hero_headline .title {
+    font-size: 4.8rem;
+  }
+
+  .hero_headline .description {
+    font-size: 1.8rem;
+    width: 384px;
+  }
+
+  .smartphone_svg {
+    width: 30rem;
+  }
+
+  .card_wrapper {
+    gap: 20px;
+  }
+
+  .details_desc {
+    font-size: 1.6rem;
+  }
+
+  .section_banner_img {
+    height: 32rem;
+  }
+
+  .section_banner_btn span {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .section_banner_btn span::before {
+    content: "";
+    display: block;
+
+    width: 0.15rem;
+    height: 3.2rem;
+    background-color: rgba(156, 163, 175, 0.4);
+  }
+}
+
+@media (width >= 1024px) {
+  .hero_section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 64px;
+
+    margin-top: 110px;
+    height: 61.2rem;
+  }
+
+  .feature_section {
+    margin-top: 20rem;
+  }
+
+  .hero_headline_wrapper {
+    width: 31.148%;
+  }
+
+  .hero_headline {
+    margin-top: 0px;
+  }
+
+  .hero_headline .title {
+    width: 85%;
+    line-height: 52px;
+    letter-spacing: -0.13rem;
+  }
+
+  .hero_headline .description {
+    width: 85%;
+  }
+
+  .smartphone_svg {
+    width: 32.5rem;
+  }
+
+  .health_list {
+    height: 29.7rem;
+  }
+
+  .health_list::before {
+    height: 26.5rem;
+  }
+
+  .card_wrapper {
+    gap: 30px;
+    flex-direction: row;
+  }
+
+  .feature_card {
+    max-width: 29rem;
+  }
+
+  .section_banner {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 120px;
+  }
+
+  .section_banner .btn_primary {
+    padding: 14px 32px;
+  }
+
+  .section_banner_wrapper {
+    padding: 56px;
+  }
+
+  .section_banner_title {
+    width: 372px;
+
+    font-size: 4.8rem;
+    line-height: 4.8rem;
+    letter-spacing: -1.2px;
+  }
+
+  .section_banner_img {
+    width: 40.6rem;
+    height: 34rem;
+    clip-path: ellipse(95% 110% at 96% 50%);
+  }
+
+  .footer {
+    font-size: 1.4rem;
+  }
+}
+
+@media (width >= 1440px) {
+  .hero_section {
+    margin-top: 140px;
+  }
+
+  .hero_headline_wrapper {
+    width: 34.148%;
+  }
+
+  .feature_card {
+    max-width: 38rem;
+  }
+
+  .info_card {
+    max-width: 34rem;
+  }
+
+  .section_banner_img {
+    width: 51.2rem;
+  }
+}

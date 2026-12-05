@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora de Média</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="./main.js" defer></script>
+  </head>
+  <body>
+    <main class="container">
+      <img class="checklist__icon" src="./assets/checklist.svg" alt="" />
+
+      <header class="header">
+        <div>
+          <h1 class="header__title">Analisador de <span>Notas</span></h1>
+          <p class="header__desc">Digite suas notas, calcule a média e descubra seu desempenho!</p>
+        </div>
+      </header>
+      <div class="grades">
+        <section class="grades__form">
+          <header class="grades__header">
+            <div>
+              <h2 class="grades__title">Suas Notas</h2>
+              <p class="grades__desc">Adicione suas notas (de 0 a 10) na lista abaixo:</p>
+            </div>
+          </header>
+          <form action="" class="form" data-js="form-grade">
+            <label class="form__label">
+              <span class="form__span">Digite a sua nota</span>
+              <input
+                class="form__input"
+                data-js="input"
+                type="text"
+                placeholder="Digite uma nota (ex: 8,5)"
+                name="grade"
+              />
+            </label>
+            <button class="btn-primary">Adicionar</button>
+          </form>
+          <div class="grades__list">
+            <h3>Notas adicionadas:</h3>
+            <ul class="grades_wrapper" data-js="ul"></ul>
+            <template data-js="grade-list">
+              <li class="grades__item" data-js="grade-item" data-grade="">
+                <span></span>
+                <img class="btn-close" data-js="btn-remove" src="./assets/close.svg" alt="" />
+              </li>
+            </template>
+            <p class="grades_p" data-js="box-info">Nenhuma nota cadastrada ainda. Adicione uma nota acima!</p>
+          </div>
+          <div class="grades-btns">
+            <button class="btn-secundary" data-js="btn-clear">
+              <img src="./assets/trash.svg" alt="" />Limpar lista
+            </button>
+            <button class="btn-primary" data-js="btn-calculate">
+              <img src="./assets/calc.svg" alt="" />Calcular média
+            </button>
+          </div>
+        </section>
+        <section class="grades__result">
+          <header class="grades__result-header">
+            <div>
+              <h2 class="grades__result-title">Resultado</h2>
+              <p class="grades__result-desc">Sua média e classificação detalhada</p>
+            </div>
+          </header>
+          <div class="grades__result-content">
+            <p class="grades__result-summary">
+              <strong class="grades__result-label">Média das suas notas</strong>
+              <strong class="grades__result-score" data-js="result">0,00</strong>
+              <span class="grades__result-note" data-js="score-message">Nenhuma nota informada</span>
+            </p>
+            <div class="divisor"></div>
+            <p class="grades__result-feedback">
+              <img class="grades__result-icon" data-js="result-icon" src="./assets/icone-menos.svg" alt="" />
+              <span class="grades__result-status" data-js="status">Sem notas</span>
+              <span class="grades__result-message" data-js="message">Adicione notas para ver o resultado</span>
+            </p>
+          </div>
+        </section>
+      </div>
+      <section class="grade-ranges">
+        <header class="grade-ranges__header">
+          <div>
+            <h2 class="grade-ranges__title">Faixas de Classificação</h2>
+            <p class="grade-ranges__desc">Entenda o que significa sua média:</p>
+          </div>
+        </header>
+
+        <div class="grade-ranges__list">
+          <!-- Bloco independente para cada cartão, facilitando as variações de cor -->
+          <article class="range-card range-card--bad">
+            <strong class="range-card__interval">0 - 4</strong>
+            <span class="range-card__label">🙁 Ruim</span>
+          </article>
+
+          <article class="range-card range-card--good">
+            <strong class="range-card__interval">5 - 7</strong>
+            <span class="range-card__label">😐 Bom</span>
+          </article>
+
+          <article class="range-card range-card--great">
+            <strong class="range-card__interval">8 - 10</strong>
+            <span class="range-card__label">😊 Ótimo</span>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
