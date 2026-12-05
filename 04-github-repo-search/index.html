@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RepoScout</title>
+    <link rel="shortcut icon" href="./assets/github.svg" type="image/svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Salva a imagem em cache pra ser exibida em aviso de queda de internet -->
+    <link rel="preload" href="./assets/warning.svg" as="image" />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./main.js" type="module" defer></script>
+  </head>
+  <body>
+    <header class="header container">
+      <div>
+        <img class="icon" src="./assets/github.svg" alt="" />
+        <strong>RepoScout</strong>
+      </div>
+    </header>
+    <main class="container">
+      <section class="hero_section">
+        <div class="illustration">
+          <img src="./assets/github-hero.svg" alt="" />
+        </div>
+        <div class="headline">
+          <div>
+            <h1 class="title">
+              Encontre repositórios <br />
+              no <span class="mark">GitHub</span>
+            </h1>
+            <p>
+              Descubra projetos incríveis, explore bibliotecas e encontre o que você precisa, de forma rápida e simples.
+            </p>
+          </div>
+          <form class="search_form" action="" data-js="search-form">
+            <label>
+              <div class="form_loupe">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path
+                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </div>
+
+              <span class="hidden">Campo de busca</span>
+              <input
+                class="search_input"
+                type="text"
+                name="search"
+                placeholder="Busque por tecnologia, projeto ou palavra-chave..."
+                autocomplete="off"
+              />
+
+              <button class="form_button" type="submit">
+                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </button>
+            </label>
+
+            <div class="key_shortcut">
+              <span class="key">Enter</span>
+              <span>para pesquisar </span>
+            </div>
+          </form>
+        </div>
+      </section>
+      <section>
+        <header class="section_header">
+          <div class="section_header_container">
+            <div>
+              <img src="./assets/layout-grid.svg" alt="" />
+              <h2 class="title">Resultados da busca</h2>
+            </div>
+            <!-- <div class="mark">24 repositórios</div> -->
+            <div class="sort">
+              <img src="./assets/star-solid.svg" alt="" />
+              Ordenados por estrelas
+            </div>
+          </div>
+          <div class="view_mode">
+            <button data-js="btn-list">
+              <img src="./assets/list.svg" alt="" />
+              Lista
+            </button>
+            <button class="btn_selected" data-js="btn-grade">
+              <img src="./assets/grade.svg" alt="" />
+              Grade
+            </button>
+          </div>
+        </header>
+        <div class="box_warning" data-js="box-warning">
+          <img src="./assets/info.svg" alt="" data-js="box-warning-img" />
+          <strong class="box-warning-title" data-js="box-warning-title"></strong>
+        </div>
+        <ol class="grade" data-js="repo-list"></ol>
+        <template data-js="repo-template">
+          <li>
+            <article class="repo_card">
+              <div class="repo_card_info">
+                <figure class="repo_header">
+                  <img src="" alt="" loading="lazy" data-js="repo-avatar" />
+                  <figcaption>
+                    <strong class="repo_subtitle" data-js="repo-author">nome do autor</strong>
+                    <h3 class="repo_title" data-js="repo-title">nome do repositório</h3>
+                  </figcaption>
+                </figure>
+                <p data-js="repo-description">descrição do repositório</p>
+              </div>
+              <div class="repo_info_container">
+                <div>
+                  <span class="repo_info">
+                    <span class="span-rounded-full" data-js="repo-language-color"></span>
+                    <span data-js="repo-language">Nome da Linguagem</span>
+                  </span>
+                  <span class="repo_info">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g>
+                        <g clip-path="url(#clip1)">
+                          <path
+                            transform="matrix(1 0 0 1 1.333 1.333)"
+                            d="M6.667 10.18L10.787 12.667L9.693 7.98L13.333 4.827L8.54 4.42L6.667 0L4.793 4.42L0 4.827L3.64 7.98L2.547 12.667L6.667 10.18Z"
+                            fill="#FBBF24"
+                          />
+                        </g>
+                      </g>
+                      <defs>
+                        <clipPath id="clip1">
+                          <path d="M0 0L16 0L16 16L0 16Z" />
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    <span data-js="repo-star"></span>
+                  </span>
+                </div>
+                <a class="repo_info" href="" target="_blank" data-js="repo-link">
+                  Ver repositório
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g>
+                      <g clip-path="url(#clip1)">
+                        <path
+                          transform="matrix(1 0 0 1 2 2)"
+                          d="M7 2L1.5 2C1.102 2 0.721 2.158 0.439 2.439C0.158 2.721 0 3.102 0 3.5L0 10.5C0 10.898 0.158 11.279 0.439 11.561C0.721 11.842 1.102 12 1.5 12L8.5 12C8.898 12 9.279 11.842 9.561 11.561C9.842 11.279 10 10.898 10 10.5L10 5M3 9L12 0M12 0L8.5 0M12 0L12 3.5"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.333"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </g>
+                    </g>
+                    <defs>
+                      <clipPath id="clip1">
+                        <path d="M0 0L16 0L16 16L0 16Z" />
+                      </clipPath>
+                    </defs>
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </li>
+        </template>
+      </section>
+    </main>
+    <footer class="container">
+      <p>© RepoScout. Busca inteligente e intuitiva de repositórios no ecossistema GitHub.</p>
+    </footer>
+  </body>
+
+  <template> </template>
+</html>
