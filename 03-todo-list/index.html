@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo-List</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="./main.js" defer></script>
+  </head>
+  <body>
+    <main class="container">
+      <header class="main-header">
+        <img src="./assets/icon-1.svg" alt="" />
+        <div>
+          <h1 class="header__title">Minhas <span class="marked-text">Tarefas</span></h1>
+          <p class="header__subtitle">Organize o que precisa ser feito.</p>
+        </div>
+      </header>
+      <section class="section">
+        <header class="section__header">
+          <img class="icon" src="./assets/sum.svg" alt="" />
+          <h2 class="subtitle">Nova tarefa</h2>
+        </header>
+        <form class="form" data-js="form">
+          <label class="form__label">
+            <span class="form__span">Digite o que você precisa fazer</span>
+            <input
+              class="form__input"
+              type="text"
+              name="task"
+              placeholder="O que você precisa fazer?"
+              data-js="input"
+            />
+          </label>
+          <button class="btn-primary" type="submit">Adicionar</button>
+        </form>
+      </section>
+      <section class="section section-task">
+        <header class="section__header">
+          <div class="section__wrapper">
+            <img class="icon" src="./assets/menu.svg" alt="" />
+            <h2 class="subtitle">Suas tarefas</h2>
+          </div>
+          <strong class="section__status">0 de 0 concluídas</strong>
+        </header>
+        <ul class="task-list" data-js="ul"></ul>
+        <template data-js="template-li">
+          <li class="task-list__item" data-js="li">
+            <label class="task-list__wrapper">
+              <input class="task-list__checkbox" type="checkbox" data-js="checkbox" />
+              <span data-js="task-text"></span>
+            </label>
+            <button class="task-list__btn" data-js="trash">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M5.25 15.75C4.8375 15.75 4.48438 15.6031 4.19063 15.3094C3.89688 15.0156 3.75 14.6625 3.75 14.25V4.5H3V3H6.75V2.25H11.25V3H15V4.5H14.25V14.25C14.25 14.6625 14.1031 15.0156 13.8094 15.3094C13.5156 15.6031 13.1625 15.75 12.75 15.75H5.25ZM12.75 4.5H5.25V14.25H12.75V4.5ZM6.75 12.75H8.25V6H6.75V12.75ZM9.75 12.75H11.25V6H9.75V12.75Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+          </li>
+        </template>
+        <p class="task-list__message hidden">Nenhuma tarefa por aqui ainda. Adicione uma nova tarefa acima!</p>
+      </section>
+      <footer>
+        <div class="hr"></div>
+        <p class="footer__p">Você consegue!</p>
+      </footer>
+    </main>
+  </body>
+</html>
