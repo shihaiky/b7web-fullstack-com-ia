@@ -6,7 +6,9 @@ Aplicação web interativa para busca e exploração de repositórios públicos 
 
 ## 📸 Demonstração
 
-> *Adicione aqui um screenshot ou GIF da aplicação em funcionamento.*
+🔗 Deploy: [Link](https://shihaiky.github.io/b7web-fullstack-com-ia/04-github-repo-search/)
+
+<img src="./preview/github-repo-search.gif" alt="Demonstração" />
 
 ---
 
@@ -42,8 +44,3 @@ Por ser uma aplicação front-end pura:
 2. Abra o arquivo `index.html` diretamente no navegador ou utilize um servidor estático local (como a extensão Live Server).
 
 ---
-
-## 🔗 Deploy
-
-- **Status**: ⏳ *Em breve*
-

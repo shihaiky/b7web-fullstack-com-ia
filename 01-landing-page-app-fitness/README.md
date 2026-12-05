@@ -6,7 +6,9 @@ Landing page moderna e responsiva para divulgação e download de um aplicativo 
 
 ## 📸 Demonstração
 
-> *Adicione aqui um screenshot ou GIF da landing page.*
+🔗 Deploy: [Link](https://shihaiky.github.io/b7web-fullstack-com-ia/01-landing-page-app-fitness/)
+
+<img src="./preview/landing-page.gif" alt="Demonstração" />
 
 ---
 
@@ -41,8 +43,3 @@ Por ser uma aplicação web estática, basta abrir o arquivo `index.html` direta
 2. Abra o arquivo `index.html` no seu navegador favorito.
 
 ---
-
-## 🔗 Deploy
-
-- **Status**: ⏳ *Em breve*
-
