@@ -29,12 +29,12 @@ Cada pasta de projeto contém seu respectivo código-fonte, recursos visuais (`a
 
 A tabela abaixo lista todos os projetos desenvolvidos, as tecnologias centrais utilizadas, o link para a documentação interna de cada um e o link de acesso ao deploy:
 
-|   #    | Projeto                         | Tecnologias                                  |                       Documentação                       |    Deploy     |
-| :----: | :------------------------------ | :------------------------------------------- | :------------------------------------------------------: | :-----------: |
-| **01** | Landing Page App Fitness        | HTML5, CSS3, Flexbox                         | [📖 Ver README](./01-landing-page-app-fitness/README.md) | ⏳ _Em breve_ |
-| **02** | Calculadora de Médias           | HTML5, CSS3, JavaScript (ES6+)               |  [📖 Ver README](./02-calculadora-de-medias/README.md)   | ⏳ _Em breve_ |
-| **03** | Lista de Tarefas (Todo List)    | HTML5, CSS3, JavaScript (ES6+), LocalStorage |        [📖 Ver README](./03-todo-list/README.md)         | ⏳ _Em breve_ |
-| **04** | Buscador de Repositórios GitHub | HTML5, CSS3, JavaScript (ES6+), GitHub API   |    [📖 Ver README](./04-github-repo-search/README.md)    | ⏳ _Em breve_ |
+|   #    | Projeto                         | Tecnologias                                  |                     Documentação                      |                                           Deploy                                            |
+| :----: | :------------------------------ | :------------------------------------------- | :---------------------------------------------------: | :-----------------------------------------------------------------------------------------: |
+| **01** | Landing Page App Fitness        | HTML5, CSS3, Flexbox                         | [Ver README](./01-landing-page-app-fitness/README.md) | 🚀 [Deploy](https://shihaiky.github.io/b7web-fullstack-com-ia/01-landing-page-app-fitness/) |
+| **02** | Calculadora de Médias           | HTML5, CSS3, JavaScript (ES6+)               |  [Ver README](./02-calculadora-de-medias/README.md)   |  🚀 [Deploy](https://shihaiky.github.io/b7web-fullstack-com-ia/02-calculadora-de-medias/)   |
+| **03** | Lista de Tarefas (Todo List)    | HTML5, CSS3, JavaScript (ES6+), LocalStorage |        [Ver README](./03-todo-list/README.md)         |        🚀 [Deploy](https://shihaiky.github.io/b7web-fullstack-com-ia/03-todo-list/)         |
+| **04** | Buscador de Repositórios GitHub | HTML5, CSS3, JavaScript (ES6+), GitHub API   |    [Ver README](./04-github-repo-search/README.md)    |    🚀 [Deploy](https://shihaiky.github.io/b7web-fullstack-com-ia/04-github-repo-search/)    |
 
 > _Conforme novos projetos forem desenvolvidos ao longo do curso, novas linhas serão adicionadas seguindo a numeração._
 
